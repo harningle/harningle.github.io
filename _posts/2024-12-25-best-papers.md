@@ -9,11 +9,41 @@ tags:         [econ]
 I left economics a few years ago but it keeps "amazing" me over and over. Here are the "best" (not necessarily econ) papers I've read in each year, i.e. my "best" paper awards.
 
 
-## 2026: Justifiable ir-reproducibility
+
+## 2026: Photoshop the archive
+
+**Giorcelli, Michela.** 2019. "The Long-Term Effects of Management and Technology Transfers." *American Economic Review* 109 (1): 121--52. doi: [10.1257/aer.20170619](https://doi.org/10.1257/aer.20170619).
+
+* Cantoni (*AER* [2026](https://www.aeaweb.org/articles?id=10.1257/aer.20250473)) physically visited archives listed in the original paper in person, and "failed to confirm the presence of any of the records described"
+* *AER* editor asked Giorcelli, and she came back with the below (I think either AI or photoshopped) images as archival evidence (and some other fake reasons)
+* Cantoni completely destroyed her with the following points!! I only listed a few here:
+    
+    <figure style="width: 99%">
+        <figure style="display: inline-block; width: 40%; margin-bottom: 0;">
+            <img src="/assets/images/giorcelli_curly_quotes.jpg">
+            <p style="text-align: center; margin-bottom: 0;">Curly quotes in her images were not available in typewriters back then</p>
+        </figure>
+        <figure style="display: inline-block; width: 59%; margin-bottom: 0;">
+            <img src="/assets/images/giorcelli_monospace.jpg">
+            <p style="text-align: center; margin-bottom: 0;">Characters not aligned, as they should with monospaced font in typewriters</p>
+        </figure><br>
+        <figure style="display: inline-block; width: 99%; margin-bottom: 0;">
+            <img src="/assets/images/giorcelli_font.png">
+            <p style="text-align: center; margin-bottom: 0;">Font in her images almost identical to font <a href="https://www.dafont.com/1942-report.font">1942 report</a>, which was created after 2000</p>
+        </figure>
+        <p><i>Source</i>: Cantoni (<i>AER</i> <a href="https://www.aeaweb.org/articles?id=10.1257/aer.20250473">2026</a>).</p>
+    </figure>
+* Peter Hull asked a [sarcastic question](https://x.com/instrumenthull/status/2127900952653148600): "Why didn't she just use a real typewriter"
+* more details in Cantoni (*AER* [2026](https://www.aeaweb.org/articles?id=10.1257/aer.20250473)), [*AER* retraction notice](https://www.aeaweb.org/articles?id=10.1257/aer.2026notice), John B. Holbein's [tweet](https://x.com/JohnHolbein1/status/2127805064916177133), Paul Novosad's [tweet](https://x.com/paulnovosad/status/2127818417352970266)
+
+
+## 2026 honourable mention: Justifiable ir-reproducibility
 
 **Aczel, Balazs, Barnabas Szaszi, Harry T. Clelland, et al.** 2026. "Investigating the Analytical Robustness of the Social and Behavioural Sciences." *Nature* 652: 135--42. doi: [10.1038/s41586-025-09844-9](https://doi.org/10.1038/s41586-025-09844-9).
 
 Using the identical dataset, multiple independent researchers can conduct justifiably different analysis, and only one-third yields the same result. A similar paper in finance calls this "nonstandard errors" (Menkveld et al., *JoF* [2024](https://doi.org/10.1111/jofi.13337)).
+
+This was my favourite paper in 2026, until Cantoni came lol. I moved it to honourable mention now.
 
 
 ## 2025: I am Corning
